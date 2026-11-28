@@ -1,0 +1,43 @@
+@import 'tailwindcss';
+
+/* PP Neue Montreal, copied over from v1/static/fonts/montreal. */
+@font-face {
+  font-family: 'PP Neue Montreal';
+  src: url('/fonts/PPNeueMontreal-Book.otf') format('opentype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PP Neue Montreal';
+  src: url('/fonts/PPNeueMontreal-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: 'PP Neue Montreal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --breakpoint-md: 800px;
+
+  /* Palette. ink → dim → tan → faint is the text density scale used by <P tone>. */
+  --color-paper: #f4efdc;
+  --color-ink: #121212;
+  --color-dim: color-mix(in oklab, #121212 60%, #b1a593);
+  --color-tan: #b1a593;
+  --color-faint: color-mix(in oklab, #b1a593 50%, #f4efdc);
+
+  /* gutter = page padding and column gap; rest = where navs and content settle. */
+  --spacing-gutter: 20px;
+  --spacing-rest: calc(50vh - 100px);
+
+  --ease-garden: cubic-bezier(0.455, 0.03, 0.515, 0.955);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-paper text-ink font-sans text-base leading-[1.3] antialiased md:text-[18px];
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+}
