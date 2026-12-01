@@ -12,7 +12,7 @@
 
 <li
   class={[
-    "relative flex justify-between group-hover/list:opacity-35 hover:opacity-100",
+    "relative flex justify-between",
     stack ? "flex-col md:flex-row md:items-baseline md:gap-x-4" : "items-baseline gap-x-4",
   ]}
 >

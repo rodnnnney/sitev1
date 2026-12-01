@@ -9,7 +9,7 @@
 
   onMount(scrollSpy);
 
-  const list = "group/list *:-mx-2 *:px-2 *:py-1 *:hover:bg-shade-50";
+  const list = "*:-mx-2 *:px-2 *:py-1 *:hover:bg-shade-50";
 </script>
 
 <div class="col-span-12 md:col-span-9">
