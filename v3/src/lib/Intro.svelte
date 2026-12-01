@@ -48,12 +48,14 @@
       const landed: HTMLElement[] = [];
       const flights = words.map((w, i) => {
         const el = spans[i];
-        const target = [...document.querySelectorAll<HTMLElement>(`[data-intro="${w.key}"]`)].find(
-          (t) => {
-            const r = t.getBoundingClientRect();
-            return r.width > 0 && r.bottom > 0 && r.top < innerHeight;
-          },
+        const shown = [...document.querySelectorAll<HTMLElement>(`[data-intro="${w.key}"]`)].filter(
+          (t) => t.getBoundingClientRect().width > 0,
         );
+        const target =
+          shown.find((t) => {
+            const r = t.getBoundingClientRect();
+            return r.bottom > 0 && r.top < innerHeight;
+          }) ?? shown[0];
         const to = target?.getBoundingClientRect();
         const opts: KeyframeAnimationOptions = {
           duration: FLY_MS,
