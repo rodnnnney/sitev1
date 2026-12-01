@@ -2,12 +2,16 @@
   import type { Snippet } from "svelte";
   import Link from "./Link.svelte";
 
-  // One line in a list: an optional link, plus optional trailing meta (a date, an author).
   let { href, meta, children }: { href?: string; meta?: string; children: Snippet } =
     $props();
+
+  const slug = $derived(href?.match(/^\/writing\/([^/]+)$/)?.[1]);
 </script>
 
-<li>
-  {#if href}<Link {href}>{@render children()}</Link>{:else}{@render children()}{/if}
-  {#if meta}<span class="ml-2 tabular-nums">{meta}</span>{/if}
+<li
+  class="relative flex items-baseline justify-between gap-4 group-hover/list:opacity-35 hover:opacity-100"
+>
+  {#if href}<Link {href} vt={slug ? `post-${slug}` : undefined} row>{@render children()}</Link
+    >{:else}{@render children()}{/if}
+  {#if meta}<span class="shrink-0 tabular-nums">{meta}</span>{/if}
 </li>

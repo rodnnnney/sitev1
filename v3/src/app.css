@@ -1,15 +1,14 @@
 @import 'tailwindcss';
 
-/* PP Neue Montreal, copied over from v1/static/fonts/montreal. */
 @font-face {
   font-family: 'PP Neue Montreal';
-  src: url('/fonts/PPNeueMontreal-Book.otf') format('opentype');
+  src: url('/fonts/PPNeueMontreal-Book.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 @font-face {
   font-family: 'PP Neue Montreal';
-  src: url('/fonts/PPNeueMontreal-Medium.otf') format('opentype');
+  src: url('/fonts/PPNeueMontreal-Medium.woff2') format('woff2');
   font-weight: 500;
   font-display: swap;
 }
@@ -18,14 +17,18 @@
   --font-sans: 'PP Neue Montreal', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --breakpoint-md: 800px;
 
-  /* Palette. ink → dim → tan → faint is the text density scale used by <P tone>. */
   --color-paper: #f4efdc;
   --color-ink: #121212;
   --color-dim: color-mix(in oklab, #121212 60%, #b1a593);
   --color-tan: #b1a593;
   --color-faint: color-mix(in oklab, #b1a593 50%, #f4efdc);
 
-  /* gutter = page padding and column gap; rest = where navs and content settle. */
+  --color-line: color-mix(in oklab, #b1a593 45%, #f4efdc);
+  --color-shade-50: color-mix(in oklab, #b1a593 14%, #f4efdc);
+  --color-shade-100: color-mix(in oklab, #b1a593 26%, #f4efdc);
+  --color-shade-200: color-mix(in oklab, #b1a593 45%, #f4efdc);
+  --color-shade-300: color-mix(in oklab, #b1a593 75%, #f4efdc);
+
   --spacing-gutter: 20px;
   --spacing-rest: calc(50vh - 100px);
 
@@ -37,7 +40,30 @@
   body {
     @apply bg-paper text-ink font-sans text-base leading-[1.3] antialiased md:text-[18px];
   }
+  html.intro { overflow: hidden; }
+
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
   }
+}
+
+::view-transition-group(*) {
+  animation-duration: 0.55s;
+  animation-timing-function: var(--ease-garden);
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.3s;
+}
+::view-transition-old(*.nav-item):only-child {
+  animation: nav-out 0.3s var(--ease-garden) both;
+}
+::view-transition-new(*.nav-item):only-child {
+  animation: nav-in 0.4s var(--ease-garden) 0.2s both;
+}
+@keyframes nav-out {
+  to { opacity: 0; transform: translateX(-24px); }
+}
+@keyframes nav-in {
+  from { opacity: 0; transform: translateX(-24px); }
 }

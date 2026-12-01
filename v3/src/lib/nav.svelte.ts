@@ -1,5 +1,3 @@
-// Sections and blocks register themselves here as they render, so the navs
-// build from the markup and nothing has to be listed twice.
 export type NavBlock = { id: string; title: string };
 export type NavSection = { id: string; title: string; blocks: NavBlock[] };
 
@@ -9,7 +7,6 @@ export const nav = $state({
   activeBlock: "",
 });
 
-/** Marks whichever section and block sits in the middle of the screen as active. */
 export function scrollSpy() {
   const io = new IntersectionObserver(
     (entries) => {

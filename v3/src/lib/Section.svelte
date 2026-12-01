@@ -6,7 +6,6 @@
   let { id, title, children }: { id: string; title: string; children: Snippet } =
     $props();
 
-  // id/title are fixed for the life of the section.
   nav.sections.push(untrack(() => ({ id, title, blocks: [] })));
   const entry: NavSection = nav.sections[nav.sections.length - 1];
   setContext("section", entry);

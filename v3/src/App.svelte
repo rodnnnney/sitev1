@@ -1,55 +1,35 @@
 <script lang="ts">
-  import { onMount } from "svelte";
-  import Header from "./lib/Header.svelte";
   import SideNav from "./lib/SideNav.svelte";
-  import Section from "./lib/Section.svelte";
-  import Block from "./lib/Block.svelte";
-  import P from "./lib/P.svelte";
-  import Item from "./lib/Item.svelte";
-  import Logo from "./lib/Logo.svelte";
-  import { scrollSpy } from "./lib/nav.svelte.ts";
+  import Home from "./lib/Home.svelte";
+  import PostView from "./lib/PostView.svelte";
+  import Stamp from "./lib/Stamp.svelte";
+  import Intro from "./lib/Intro.svelte";
+  import { router, startRouter } from "./lib/router.svelte.ts";
+  import { findPost } from "./lib/writing/posts.svelte.ts";
 
-  onMount(scrollSpy);
+  $effect(startRouter);
+
+  const post = $derived(findPost(router.path));
+  const intro = router.path === "/";
 </script>
 
 <div class="flex min-h-svh flex-col">
-<Header>Rodney Shen</Header>
+  <header class="p-gutter text-center">
+    <h1><a href="/" data-intro="name">Rodney Shen</a></h1>
+  </header>
 
-<main class="grid flex-1 grid-cols-12 items-start gap-x-gutter px-gutter">
-  <SideNav />
+  <main class="grid flex-1 grid-cols-12 items-start gap-x-gutter px-gutter">
+    <SideNav />
+    {#if post}
+      {#key post.slug}<PostView {post} />{/key}
+    {:else}
+      <Home />
+    {/if}
+  </main>
 
-  <div class="col-span-12 md:col-span-9">
-    <Section id="about" title="About">
-      <Block id="about-intro" title="Intro">
-        <P tone="ink">
-          I'm Rodney, I've lost track on the number of gap semesters I've taken because I'm having such a good time at TextQL.
-          I'm a techno-optimist, curious about everything in technology: its history, its philosophy, its implications, and (obviously) its implementations.
-        </P>
-        <P>Outside of tech, I love to travel, run, and discover new restaurants and music.</P>
-      </Block>
-    </Section>
-
-    <Section id="writing" title="Writing">
-      <Block id="writing-posts" title="Posts">
-        <ul>
-          <Item href="/writing/parquet" meta="11/10/26">Parquet</Item>
-          <Item href="/writing/bubbleologist" meta="14/10/25">Bubbleologist</Item>
-          <Item href="/writing/pace-factor" meta="06/06/25">Pace Factor</Item>
-        </ul>
-      </Block>
-    </Section>
-
-    <Section id="contact" title="Contact">
-      <Block id="contact-links" title="Links">
-        <ul>
-          <Item href="https://x.com/992rodney">x (twitter)</Item>
-          <Item href="https://github.com/rodnnnney">github</Item>
-          <Item href="mailto:rodneyshenn@gmail.com">email</Item>
-        </ul>
-      </Block>
-    </Section>
-  </div>
-</main>
-
-<Logo corner="right" />
+  <footer class="flex justify-end p-gutter pb-[max(20px,env(safe-area-inset-bottom))]">
+    <a href="#about" aria-label="Back to top" class="text-ink"><Stamp /></a>
+  </footer>
 </div>
+
+{#if intro}<Intro />{/if}
