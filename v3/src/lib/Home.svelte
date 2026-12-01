@@ -34,7 +34,7 @@
     <Block id="writing-recs" title="Recs">
       <ul class={list}>
         {#each reading as r (r.href)}
-          <Item href={r.href} meta={r.author}>{r.title}</Item>
+          <Item href={r.href} meta={r.author} stack>{r.title}</Item>
         {/each}
       </ul>
     </Block>

@@ -2,12 +2,19 @@
   import type { Snippet } from "svelte";
   import Link from "./Link.svelte";
 
-  let { href, meta, children }: { href?: string; meta?: string; children: Snippet } =
-    $props();
+  let {
+    href,
+    meta,
+    stack = false,
+    children,
+  }: { href?: string; meta?: string; stack?: boolean; children: Snippet } = $props();
 </script>
 
 <li
-  class="relative flex items-baseline justify-between gap-4 group-hover/list:opacity-35 hover:opacity-100"
+  class={[
+    "relative flex justify-between group-hover/list:opacity-35 hover:opacity-100",
+    stack ? "flex-col md:flex-row md:items-baseline md:gap-x-4" : "items-baseline gap-x-4",
+  ]}
 >
   {#if href}<Link {href} row>{@render children()}</Link
     >{:else}{@render children()}{/if}
