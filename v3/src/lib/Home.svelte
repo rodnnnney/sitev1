@@ -16,7 +16,7 @@
   <Section id="about" title="About">
     <Block id="about-intro" title="Intro">
       <P tone="ink">
-        I'm Rodney, I've lost track on the number of gap semesters I've taken because I'm having <em>such a good time</em> at TextQL.
+        I'm Rodney. I've lost track of the number of gap semesters I've taken because I'm having <em>such a good time</em> at TextQL.
         I'm a techno-optimist, curious about everything in technology: its history, its philosophy, its implications, and (obviously) its implementations.
       </P>
       <P>Outside of tech, I love to travel, run, and discover new restaurants and music.</P>

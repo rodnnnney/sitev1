@@ -37,7 +37,7 @@
     metric measures the number of possessions a team averages per 48-minute
     regulation game. This stat gives in-depth insights into the playing
     styles, both offensive and defensive systems of teams, and competitive
-    advantages that stem far beyond the stat sheet. The formula for
+    advantages that extend far beyond the stat sheet. The formula for
     calculating pace is:
   </p>
 
@@ -58,8 +58,8 @@
   </p>
 
   <p>
-    By default, an easy takeaway would be simply the increased amount of shot
-    opportunities. You can imagine Ottawa like an NBA team with a lower Pace
+    By default, an easy takeaway would be simply the increased number of shot
+    opportunities. You can imagine Ottawa as an NBA team with a lower Pace
     Factor—a slower-paced team with a larger emphasis on half-court sets and
     high-efficiency plays (the San Antonio Spurs come to mind). Life is
     comfortable, low stress, livable wages, decently low crime, overall quiet
@@ -67,20 +67,20 @@
   </p>
 
   <p>
-    When you contrast this to NYC, it's like a different planet. The pace in
+    When you contrast this with NYC, it's like a different planet. The pace in
     NYC is night and day compared to Ottawa. You are stepping onto a team with
     one of the top 5 Pace Factors across the whole league. On average,
     high-pace teams generate more possessions per game, creating additional
     opportunities to score. For example, the 2024-2025 Memphis Grizzlies led
     the NBA with 106.9 possessions per 48 minutes. This draws a direct
-    correlation with their league-high 18.8 fastbreak points per game. This
-    further enforces the connection between more possessions equating to more
+    correlation with their league-high 18.8 fast-break points per game. This
+    further reinforces the connection between more possessions equating to more
     shot attempts, particularly in transition, where offensive efficiency
     peaks. This doesn't come without drawbacks: high tempo imposes physical
     strain not only on opponents but on the offensive team as well. In 2024,
     the Atlanta Hawks (3rd in pace) used their young roster's energy to
     fatigue older teams; this is evident in the average decline of 12.3% in
-    fourth quarter shooting against them. However, this is true for the team
+    fourth-quarter shooting against them. However, this is true for the team
     applying the pressure as well. As a result of the fast-paced offense,
     increased turnover rates are a common side effect. The 2024 Washington
     Wizards (4th in pace) committed 15.8 turnovers per game (3rd most),
@@ -108,7 +108,7 @@
     Well, in the name of confirmation bias, I will offer an alternative. I
     believe that a hybrid model that combines the pros and cons of playing
     fast and slow pace could be a practical compromise. For example, the
-    Denver Nuggets ranked 1st in fastbreak points (18.8 ppg) while maintaining
+    Denver Nuggets ranked 1st in fast-break points (18.8 ppg) while maintaining
     a moderate 98.8 pace (Jokic did this). They selectively pushed tempo after
     defensive rebounds, generating 23.4% of their offense in transition.
     Combined with a unicorn 7-footer in Jokic who has playmaking ability
@@ -123,7 +123,7 @@
     your teammates. This is a lesson that can be applied much further than just
     the basketball court. This can be compared to joining an early-stage startup
     with a strong team. The environment is unlike any other; you are forced to
-    learn and execute faster— this is equivalent to joining an NBA team like the
+    learn and execute faster—this is equivalent to joining an NBA team like the
     Grizzlies with a much higher pace factor. However, pace factor is a double-edged
     sword: it tires both the offensive and defensive teams, and when tired, passes
     get lazier, shooting percentage falls, etc. The best teams in the NBA balance
@@ -134,10 +134,10 @@
   <H title="Conclusion" />
 
   <p>
-    My personal takeaway would be that I would much rather play on a high pace
+    My personal takeaway would be that I would much rather play on a high-pace
     team than a slow one. Both have their strengths and weaknesses, but I
     believe that it is much easier to learn to slow down than it is to learn
-    to speed up. This is why cars are designed with 250km/h+ top speed limits
-    when most of the time, you are cruising at about half that.
+    to speed up. This is why cars are designed with 250 km/h+ top speed limits
+    when, most of the time, you are cruising at about half that.
   </p>
 </div>

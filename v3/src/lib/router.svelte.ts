@@ -1,27 +1,18 @@
 import { tick } from "svelte";
-import { reduceMotion } from "./motion";
 import { findPost, loadPost } from "./writing/posts.svelte.ts";
 
 export const router = $state({ path: location.pathname });
 
 let homeScroll = 0;
 
-async function swap(path: string, hash: string, restore: boolean) {
+async function go(path: string, hash = "", restore = false) {
+  await loadPost(findPost(path));
   if (router.path === "/") homeScroll = scrollY;
   router.path = path;
   await tick();
   const target = hash && document.getElementById(hash.slice(1));
-  if (target) target.scrollIntoView();
-  else scrollTo(0, restore && path === "/" ? homeScroll : 0);
-}
-
-async function go(path: string, hash = "", restore = false) {
-  await loadPost(findPost(path));
-  if (!document.startViewTransition || reduceMotion()) {
-    await swap(path, hash, restore);
-    return;
-  }
-  document.startViewTransition(() => swap(path, hash, restore));
+  if (target) target.scrollIntoView({ behavior: "instant" });
+  else scrollTo({ top: restore && path === "/" ? homeScroll : 0, behavior: "instant" });
 }
 
 function onClick(e: MouseEvent) {

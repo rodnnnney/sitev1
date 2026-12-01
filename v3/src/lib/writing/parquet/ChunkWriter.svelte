@@ -17,7 +17,7 @@
     {
       title: "page full: bit width",
       ms: 6000,
-      body: "The buffer reaches the page size (8 values here, ~1 MB in practice) and flushes. 3 dictionary entries means indexes 0 to 2, which fit in 2 bits. (parquet-go encodes here, at flush; parquet-java encodes each code as it arrives. Same bytes either way.)",
+      body: "The buffer reaches the page size (8 values here, ~1 MB in practice) and flushes. 3 dictionary entries mean indexes 0 to 2, which fit in 2 bits. (parquet-go encodes here, at flush; parquet-java encodes each code as it arrives. Same bytes either way.)",
     },
     {
       title: "bit-pack",
