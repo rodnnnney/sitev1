@@ -17,7 +17,7 @@
 
   <p>
     During the dot-com bubble, the same telecom companies that raised enormous
-    amounts of capital were the ones that built out the massive fiber optics
+    amounts of capital were the ones that built out the massive fiber-optic
     networks. When they eventually went under, those networks were bought up
     for pennies. This would lay the groundwork for the next generation of
     companies that would enable broadband, streaming, cloud computing, and
@@ -36,15 +36,15 @@
   <p>
     Here's my contrarian take: if we keep going like this, Canada gets
     absorbed into America within a generation. Not through invasion but
-    economically. We’re already lagging behind the rest of the G7 in
-    productivity. Aside from outliers like Shopify, Wealthsimple, and maybe Cohere, our biggest companies are mostly banks.
-    Profiting from the stagnation rather than the creation of something net
-    new. If you compare this America's top companies, you'll see majority of
-    them are companies are tech companies.
+    economically. We're already lagging behind the rest of the G7 in
+    productivity. Aside from outliers like Shopify, Wealthsimple, and maybe Cohere, our biggest companies are mostly banks,
+    profiting from the stagnation rather than the creation of something net
+    new. If you compare this to America's top companies, you'll see the majority of
+    them are tech companies.
   </p>
 
   <p>
-    The solution isn't being more careful. It's the opposite, we need positive
+    The solution isn't being more careful. It's the opposite: we need positive
     bubbles. We need environments where people are taking asymmetrical,
     ambitious bets and where failure teaches you something instead of ending
     your career.

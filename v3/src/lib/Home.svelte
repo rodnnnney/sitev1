@@ -9,14 +9,14 @@
 
   onMount(scrollSpy);
 
-  const list = "group/list *:-mx-2 *:px-2 *:py-1 *:hover:bg-shade-50";
+  const list = "*:-mx-2 *:px-2 *:py-1 *:hover:bg-shade-50";
 </script>
 
 <div class="col-span-12 md:col-span-9">
   <Section id="about" title="About">
     <Block id="about-intro" title="Intro">
       <P tone="ink">
-        I'm Rodney, I've lost track on the number of gap semesters I've taken because I'm having <em>such a good time</em> at TextQL.
+        I'm Rodney. I've lost track of the number of gap semesters I've taken because I'm having <em>such a good time</em> at TextQL.
         I'm a techno-optimist, curious about technology in all its forms: its history, its philosophy, its implications, and (obviously) its implementations.
       </P>
       <P>Outside of tech, I love to travel, run, and discover new restaurants and music.</P>
@@ -34,7 +34,7 @@
     <Block id="writing-recs" title="Recs">
       <ul class={list}>
         {#each reading as r (r.href)}
-          <Item href={r.href} meta={r.author}>{r.title}</Item>
+          <Item href={r.href} meta={r.author} stack>{r.title}</Item>
         {/each}
       </ul>
     </Block>

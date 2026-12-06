@@ -3,10 +3,9 @@
 
   let {
     href,
-    vt,
     row = false,
     children,
-  }: { href: string; vt?: string; row?: boolean; children: Snippet } = $props();
+  }: { href: string; row?: boolean; children: Snippet } = $props();
 
   const external = $derived(/^https?:/.test(href));
 </script>
@@ -15,7 +14,6 @@
   {href}
   target={external ? "_blank" : undefined}
   rel={external ? "noopener noreferrer" : undefined}
-  style:view-transition-name={vt}
   class={[
     "text-ink",
     row

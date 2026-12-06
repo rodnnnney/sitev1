@@ -46,24 +46,3 @@
     html { scroll-behavior: auto; }
   }
 }
-
-::view-transition-group(*) {
-  animation-duration: 0.55s;
-  animation-timing-function: var(--ease-garden);
-}
-::view-transition-old(root),
-::view-transition-new(root) {
-  animation-duration: 0.3s;
-}
-::view-transition-old(*.nav-item):only-child {
-  animation: nav-out 0.3s var(--ease-garden) both;
-}
-::view-transition-new(*.nav-item):only-child {
-  animation: nav-in 0.4s var(--ease-garden) 0.2s both;
-}
-@keyframes nav-out {
-  to { opacity: 0; transform: translateX(-24px); }
-}
-@keyframes nav-in {
-  from { opacity: 0; transform: translateX(-24px); }
-}

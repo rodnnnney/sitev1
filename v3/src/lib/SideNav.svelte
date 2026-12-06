@@ -17,22 +17,19 @@
   {#if current}
     <a
       href="/"
-      class="mb-4 block text-tan transition-colors duration-300 ease-garden hover:text-ink focus-visible:text-ink"
-      style:view-transition-name="nav-back"
-      style:view-transition-class="nav-item">← Return</a
-    >
+      class="mb-4 block text-tan transition-colors duration-300 ease-garden hover:text-ink focus-visible:text-ink">← Return</a>
   {/if}
   <ul>
     {#if current}
       {#each posts as p (p.slug)}
         <li>
-          <NavLink href="/writing/{p.slug}" vt="post-{p.slug}" active={p === current}>{p.title}</NavLink>
+          <NavLink href="/writing/{p.slug}" active={p === current}>{p.title}</NavLink>
         </li>
       {/each}
     {:else}
       {#each nav.sections as s (s.id)}
         <li>
-          <NavLink href="#{s.id}" intro={s.id} vt="nav-{s.id}" active={nav.activeSection === s.id}>{s.title}</NavLink>
+          <NavLink href="#{s.id}" intro={s.id} active={nav.activeSection === s.id}>{s.title}</NavLink>
         </li>
       {/each}
     {/if}
